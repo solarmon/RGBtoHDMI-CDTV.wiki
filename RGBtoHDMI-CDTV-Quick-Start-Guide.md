@@ -2,7 +2,9 @@
 
 Scan the following QR code to get a link to this page:
 
+![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/RGBtoHDMI-CDTV-Quick-Start-Guide.png)
 
+https://github.com/solarmon/RGBtoHDMI-CDTV/wiki/RGBtoHDMI-CDTV-Quick-Start-Guide
 
 # Requirements
 
@@ -11,26 +13,16 @@ Scan the following QR code to get a link to this page:
   - Rasberry Pi Zero **1.3** (No Wireless, No Header)
   - Rasberry Pi Zero **W** (**W**ireless, No Header)
   - Rasberry Pi Zero **WH** (**W**ireless, **H**eader)
-  - Rasberry Pi Zero **W 2** (**W**ireless, Version 2)
+  - Rasberry Pi Zero **W 2** (**W**ireless, Version 2) - requires at least **beta43** release
 
 **Note:** The RGBtoHDMI solution does not use or require wireless, but getting the WH version may be the easiest and most convenient. If there is no header, you will have to source and solder it on yourself.
 
 * Micro SD card
-  - for use in the Raspberry Pi for the firmware and for storing screen captures. (**short** press the menu button to take a screen capture, in Single Button Mode)
+  - for use in the Raspberry Pi for the firmware and for storing screen captures. (**CAPTURE** button to take a screen capture)
   - The RGBtoHDMI Raspberry Pi software takes up less than 50MB of space, so most micro SD card storage sizes will be suitable.
 
 * Mini HDMI adapter/cable
   - The Raspberry Pi Zero has a mini HDMI connector, and this needs to be presented to the outside of the Amiga case.
-
-# Pi Orientation
-
-Please make sure you orientate the Pi correctly on to the RGBtoHDMI board, otherwise you may damage it.
-
-![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot%20-%20Bottom%20-%20With%20Pi.png)
-
-# FFC Flex Cable and Connector
-
-When connecting the FFC Flex cable to the FFC connector the **blue** side of it must be facing **up**.
 
 # Preparing the micro SD card
 
@@ -44,8 +36,35 @@ or the **beta** releases from:
 
 https://github.com/IanSB/RGBtoHDMI/releases
 
+**beta43** release is currently required for **Raspberry Pi Zero W 2** 
+
 * Unzip the file and copy the whole contents of it to the root of the micro SD card.
 
+# Pi Orientation
+
+Please make sure you orientate the Pi correctly on to the RGBtoHDMI board, otherwise you may damage it.
+
+* If present, remove the M2.5 screw from the hex standoff.
+* Mount the Pi facing down on to the Pi header, with the ports facing the face plate.
+* Screw back the M.25 screw back to secure the Pi in position.
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Pi%20Orientation.JPG)
+
+# Installation
+
+When connecting the FFC Flex cable to the FFC connector the **blue** side of it must be facing **up**.
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Installation%20-%20Denise%20Break%20and%20Flex%20Cable%20-%20Side.JPG)
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Installation%20-%20Denise%20Break%20and%20Flex%20Cable%20-%20Rear.JPG)
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Installation%20-%20Main%20Board%20Flex%20Connection.JPG)
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Installation%20-%20Main%20Board%20Insertion.JPG)
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Installation%20-%20Main%20Board%20Flex%20Cable.JPG)
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Installation%20-%20Complete.JPG)
 
 # CPLD Recovery Menu
 
