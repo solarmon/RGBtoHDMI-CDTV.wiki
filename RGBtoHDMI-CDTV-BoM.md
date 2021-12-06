@@ -1,0 +1,34 @@
+# RGBtoHDMI CDTV Main Board
+
+* 4 x 0805 SMT Resistor - 1K
+* 1 x 0805 SMT Resistor - 1K5
+* 2 x 0805 SMD Resistor 4K7
+* 1 x 0805 SMD Capacitor - 10uF
+* 3 x 0805 SMD Capacitor - 100nF
+
+* Xilinx XC9572XL-10VQG44C CPLD
+
+* 2x20pin 2.54mm Pitch Female Header Socket
+
+* 3x2x4mm Rectangular LED - Yellow
+* 3x2x4mm Rectangular LED - Red
+
+* FFC 18pin 1mm pitch connector
+
+* 3 x 6x6x9mm right-angle push button
+
+* 1x4 2.54mm right-angle pin header
+* 1x2 2.54mm right-angle pin header
+
+* M2.5 x 11mm Hex standoff
+* M2.5 x 5mm pan head screw
+ 
+# CDTV Denise Breakout Board
+
+* FFC 18pin 1mm pitch 30cm flex cable
+* FFC 18pin 1mm pitch connector
+* 2 x 2x12pin 15.24mm Wide DIP Socket
+  - or 1 x 2x24pin 15.24mm Wide DIP Socket
+  - or 2 x 24pin 2.54mm pitch pin header socket
+* 2 x 24pin gold plated 2.54mm pitch pin header
+
