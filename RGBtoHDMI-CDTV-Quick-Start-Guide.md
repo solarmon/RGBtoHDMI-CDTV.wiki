@@ -50,6 +50,12 @@ Please make sure you orientate the Pi correctly on to the RGBtoHDMI board, other
 
 ![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Pi%20Orientation.JPG)
 
+# JP1 Jumper
+
+The **JP1** jumper is **optional**. When jumpered/connected it connects the **5V** rail coming over the FFC flex cable. The board normally gets its 5V source from the Video Slot connector.
+
+It useful to use JP1 for testing the board without having it seated in the Video Slot.
+
 # Installation
 
 ## Denise Breakout Board
