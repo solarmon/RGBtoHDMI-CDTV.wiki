@@ -36,7 +36,7 @@ or the **beta** releases from:
 
 https://github.com/IanSB/RGBtoHDMI/releases
 
-**beta43** release is currently required for **Raspberry Pi Zero W 2** 
+At least **beta43** release is currently required for a **Raspberry Pi Zero W 2** 
 
 * Unzip the file and copy the whole contents of it to the root of the micro SD card.
 
@@ -52,17 +52,34 @@ Please make sure you orientate the Pi correctly on to the RGBtoHDMI board, other
 
 # Installation
 
-When connecting the FFC Flex cable to the FFC connector the **blue** side of it must be facing **up**.
+## Denise breakout adapter
+
+* Remove the Denise chip using an appropriate chip remover tool.
+* Put the Denise chip in to the Denise breakout board, making sure the orientation is correct - the notch should be on the end opposite the FFC connector.
+* Insert the Denise breakout board on to the Denise socket, making sure that the FFC connector end is facing the rear of the CDTV.  
 
 ![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Installation%20-%20Denise%20Break%20and%20Flex%20Cable%20-%20Side.JPG)
 
+* When connecting the FFC Flex cable to the FFC connector the **blue** side of it must be facing **up**.
+* Make sure the flex cable runs under the CDROM ribbon cable.
+
 ![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Installation%20-%20Denise%20Break%20and%20Flex%20Cable%20-%20Rear.JPG)
+
+* Before inserting the main board, you might find it easier to connect the FFC flex cable first.
 
 ![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Installation%20-%20Main%20Board%20Flex%20Connection.JPG)
 
+* When inserting the RGBtoHDMI board, make sure it is inserted in to the plastic guide slots.
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Installation%20-%20Main%20Board%20Insertion%20-%20Guide%20Slots.JPG)
+
 ![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Installation%20-%20Main%20Board%20Insertion.JPG)
 
+* Be careful to make sure all of the flex cable is inside, so that it does not get pinched when pushing the RGBtoHDMI board all the way in.
+ 
 ![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Installation%20-%20Main%20Board%20Flex%20Cable.JPG)
+
+* Push the RGBtoHDMI board all the way in and you should feel it seat in to the Video Slot connector. Secure the board with the two screws.
 
 ![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Installation%20-%20Complete.JPG)
 
