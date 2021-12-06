@@ -114,8 +114,10 @@ Once the CPLD chip is programmed, you can now proceed with the initial setup and
 
 By default, the RGBtoHDMI does not have the right profile for use in an Amiga. You need to make sure the `Amiga` profile is used.
 
-* In OSD menu, use **DOWN**/**UP** buttons to got to **Profile**.
-- **MENU** button press to  select **Profile**. 
+Press the **MENU** button to access the OSD menu.
+
+* In the OSD menu, use **DOWN**/**UP** buttons to got to **Profile**.
+- **SELECT** button press to select **Profile**. 
 - **DOWN**/**UP** buttons until it changes to `Amiga`. (Default is `Acorn Electron`, so it should be the next one).
 - **SELECT** button to go back up the OSD menu.
 
@@ -123,7 +125,7 @@ By default, the RGBtoHDMI does not have the right profile for use in an Amiga. Y
 
 Even when the correct **Amiga** profile is used, it is may not be calibrated for your Amiga. An auto calibration is required.
 
- - In OSD menu, use **DOWN**/**UP** buttons until you get to "**Auto Calibrate Video Settings**" 
+ - In the OSD menu, use **DOWN**/**UP** buttons until you get to "**Auto Calibrate Video Settings**" 
  - **SELECT** button to select it.
  - **SELECT** button again to confirm.
 
@@ -131,7 +133,7 @@ Even when the correct **Amiga** profile is used, it is may not be calibrated for
 
 Make sure the changes have been saved to your Raspberry Pi.
 
-- In OSD menu, Use **DOWN**/**UP** buttons until you get to "**Save Configuration**"
+- In the OSD menu, Use **DOWN**/**UP** buttons until you get to "**Save Configuration**"
 * **SELECT** button press to select "**Save Configuration**"
 * **DOWN**/**UP** buttons to get to 'Return' and long press to exit the OSD menu.
 
