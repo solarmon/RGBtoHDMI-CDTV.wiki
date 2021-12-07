@@ -36,7 +36,7 @@ or the **beta** releases from:
 
 https://github.com/IanSB/RGBtoHDMI/releases
 
-At least **beta43** release is currently required for a **Raspberry Pi Zero W 2** 
+At least **beta43** release is currently required for a **Raspberry Pi Zero 2 W** 
 
 * Unzip the file and copy the whole contents of it to the root of the micro SD card.
 
