@@ -143,6 +143,14 @@ Make sure the changes have been saved to your Raspberry Pi.
 * **SELECT** button press to select "**Save Configuration**"
 * **DOWN**/**UP** buttons to get to 'Return' and long press to exit the OSD menu.
 
+# Serial Output
+
+There is a Serial Output port that can be used to get debug status and information from the RGBtoHDMI firmware. This info can be used when submitting a support ticket. 
+
+The port uses standard 2.54mm pitch header pins, and you can connect to them using Dupont connectors.
+
+Even though the serial output port provides **+5V**, **GND**, **TX** and **RX** pins, you really only need to connect to the **TX** pin and set the serial baud rate to **115200**.
+
 # Issues and Support
 
 If you have any issues with the initial setup and use of this RGBtoHDMI board then please raise a ticket at:
