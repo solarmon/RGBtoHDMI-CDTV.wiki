@@ -1,25 +1,33 @@
+It is recommended to get the component list from the KiCAD design files themselves, but here is a summarised BoM.
+
 # RGBtoHDMI CDTV Main Board
 
+Resistors:
 * 4 x 0805 SMT Resistor - 1K
 * 1 x 0805 SMT Resistor - 1K5
 * 2 x 0805 SMD Resistor 4K7
+
+Caps:
 * 1 x 0805 SMD Capacitor - 10uF
 * 3 x 0805 SMD Capacitor - 100nF
 
+ICs:
 * Xilinx XC9572XL-10VQG44C CPLD
 
+Connectors:
 * 2x20pin 2.54mm Pitch Female Header Socket
-
-* 3x2x4mm Rectangular LED - Yellow
-* 3x2x4mm Rectangular LED - Red
-
 * FFC 18pin 1mm pitch connector
-
-* 3 x 6x6x9mm right-angle push button
-
 * 1x4 2.54mm right-angle pin header
 * 1x2 2.54mm right-angle pin header
 
+LEDs:
+* 3x2x4mm Rectangular LED - Yellow
+* 3x2x4mm Rectangular LED - Red
+
+Buttons:
+* 3 x 6x6x9mm right-angle push button
+
+Mounts:
 * M2.5 x 11mm Hex standoff
 * M2.5 x 5mm pan head screw
  
