@@ -23,7 +23,7 @@
 * M2.5 x 11mm Hex standoff
 * M2.5 x 5mm pan head screw
  
-# CDTV Denise Breakout Board
+# CDTV Denise Breakout Board v1
 
 * FFC 18pin 1mm pitch 30cm flex cable
 * FFC 18pin 1mm pitch connector
@@ -32,3 +32,7 @@
   - or 2 x 24pin 2.54mm pitch pin header socket
 * 2 x 24pin gold plated 2.54mm pitch pin header
 
+# CDTV Denise Breakout Board v2
+* FFC 18pin 1mm pitch 30cm flex cable
+* FFC 18pin 1mm pitch connector
+* 48 x round female pins
