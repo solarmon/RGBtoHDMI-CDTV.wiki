@@ -31,7 +31,7 @@ Note: for bulk quantity builds you will want a jig to help with the build.
 ![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Mount%20Slots%20-%20Rounded%20Corners.jpg)
 * Use the **Acrylic Black Marker** on the mount slot edges. (So they appear black on the front of the face plate).
 * Use the **Acrylic Black Marker** on outer edge of the face plate.
-* Attach the face plate to the main board, making sure it is at a 90 degrees angle to the main board.
+* Attach the face plate to the main board, making sure it is perpendicular to the main board.
 * Where the mounting slot edges meet the mount slot holes, there are solder pads that are soldered together to secure the two boards together. 
 
 ### Attach LEDs:
@@ -44,7 +44,16 @@ Note: for bulk quantity builds you will want a jig to help with the build.
 
 # CDTV Denise Breakout Board v1
 
-TODO...
+## Build Steps
+
+### Solder SMD Components
+
+* FFC Connector
+
+### Solder THT Components
+
+* Solder the pins strip first. You should use a breadboard to help keep the pins perpendicular to the board.
+* Solder the DIP socket(s), making sure the notch is in same direction as on the silk screen.
 
 # CDTV Denise Breakout Board v2
 
