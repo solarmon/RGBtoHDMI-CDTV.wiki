@@ -7,6 +7,8 @@
 
 ## Recommended Build Steps
 
+These are the recommended sequence of steps in order of how you should build it.
+
 ### Solder the following SMD components - on the top of the board:
 
 * CPLD (take special note of where pin 1 should be)
@@ -25,7 +27,7 @@
 
 Note: for bulk quantity builds you will want a jig to help with the build.
 
-* Use the **Fine Needle File** on the mounting slot edges so they are slightly rounded - enough to fit in to the mount slot holes of the face plate.
+* Use the **Fine Needle File** on the mounting slot corners so they are slightly rounded - enough to fit in to the mount slot holes of the face plate.
 * Use the **Acrylic Black Marker** on the mount slot edges. (So they appear black on the front of the face plate).
 * Use the **Acrylic Black Marker** on outer edge of the face plate.
 * Attach the face plate to the main board, making sure it is at a 90 degrees angle to the main board.
@@ -33,8 +35,8 @@ Note: for bulk quantity builds you will want a jig to help with the build.
 
 ### Attach LEDs:
 
-* Bend the LED legs appropriately, taking note of the polarity. **TODO: More details !!!**
-* Fit the LEDs (taking note of the polarity), pushing them in to the LED mounting holes on the face plate. **TODO: More details !!!**
+* Use the **Fine Needle File** on the LED corners so they are slightly rounded - enough to fit in to the LED holes of the face plate.
+* [[Prepare and install the LEDs|RGBtoHDMI-CDTV-Build-Guide---LEDs]]
 * Solder the LED legs. It is easier from the top of the board
 * Snip off the excess legs from the underside of the board.
 
