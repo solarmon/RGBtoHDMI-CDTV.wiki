@@ -28,8 +28,10 @@ Buttons:
 * 3 x 6x6x9mm right-angle push button
 
 Mounts:
-* M2.5 x 11mm Hex standoff
-* M2.5 x 5mm pan head screw
+* 1 x M2.5x11mm Hex standoff
+* 1 x M2.5x5mm pan head screw
+
+(Only 1 mount post is required, but you can have more as per your requirement)
  
 # CDTV Denise Breakout Board v1
 
