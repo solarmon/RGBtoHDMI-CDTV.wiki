@@ -28,6 +28,7 @@ These are the recommended sequence of steps in order of how you should build it.
 Note: for bulk quantity builds you will want a jig to help with the build.
 
 * Use the **Fine Needle File** on the mounting slot corners so they are slightly rounded - enough to fit in to the mount slot holes of the face plate.
+![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Mount%20Slots%20-%20Rounded%20Corners.jpg)
 * Use the **Acrylic Black Marker** on the mount slot edges. (So they appear black on the front of the face plate).
 * Use the **Acrylic Black Marker** on outer edge of the face plate.
 * Attach the face plate to the main board, making sure it is at a 90 degrees angle to the main board.
@@ -36,6 +37,7 @@ Note: for bulk quantity builds you will want a jig to help with the build.
 ### Attach LEDs:
 
 * Use the **Fine Needle File** on the LED corners so they are slightly rounded - enough to fit in to the LED holes of the face plate.
+![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20LED%20-%20Rounded%20Corners.jpg)
 * [[Prepare and install the LEDs|RGBtoHDMI-CDTV-Build-Guide---LEDs]]
 * Solder the LED legs. It is easier from the top of the board
 * Snip off the excess legs from the underside of the board.
