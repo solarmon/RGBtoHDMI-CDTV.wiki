@@ -9,6 +9,12 @@
 
 These are the recommended sequence of steps in order of how you should build it.
 
+### Chamfer CN10 Connector Edge
+
+Use the **Fine Needle File** on the CN10 connector edges to chamfer the top and bottom edges:
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV/blob/main/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20CDTV%20Video%20Slot/Installation/RGBtoHDMI%20CDTV%20-%20Mount%20Slots%20-%20Chamfered%20CN10%20Edge.jpg)
+
 ### Solder the following SMD components - on the top of the board:
 
 * CPLD (take special note of where pin 1 should be)
