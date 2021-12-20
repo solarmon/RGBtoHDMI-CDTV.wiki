@@ -13,7 +13,7 @@ https://github.com/solarmon/RGBtoHDMI-CDTV/wiki/RGBtoHDMI-CDTV-Quick-Start-Guide
   - Rasberry Pi Zero **1.3** (No Wireless, No Header)
   - Rasberry Pi Zero **W** (**W**ireless, No Header)
   - Rasberry Pi Zero **WH** (**W**ireless, **H**eader)
-  - Rasberry Pi Zero **2 W** (Version **2** **W**ireless) - requires at least **beta43** release
+  - Rasberry Pi Zero **2 W** (Version **2** **W**ireless) - requires at least **beta51** release
 
 **Note:** The RGBtoHDMI solution does not use or require wireless, but getting the WH version may be the easiest and most convenient. If there is no header, you will have to source and solder it on yourself.
 
@@ -36,7 +36,7 @@ or the **beta** releases from:
 
 https://github.com/IanSB/RGBtoHDMI/releases
 
-At least **beta43** release is currently required for a **Raspberry Pi Zero 2 W** 
+At least **beta51** release is currently required for a **Raspberry Pi Zero 2 W** 
 
 * Unzip the file and copy the whole contents of it to the root of the micro SD card.
 
