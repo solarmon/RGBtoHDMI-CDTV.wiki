@@ -16,7 +16,7 @@ ICs:
 
 Connectors:
 * 2x20pin 2.54mm Pitch Female Header Socket
-* FFC 18pin 1mm pitch connector
+* FFC 18pin 1mm pitch connector (contacts at bottom)
 * 1x4 2.54mm right-angle pin header
 * 1x2 2.54mm right-angle pin header
 
@@ -35,8 +35,8 @@ Mounts:
  
 # CDTV Denise Breakout Board v1
 
-* FFC 18pin 1mm pitch 30cm flex cable
-* FFC 18pin 1mm pitch connector
+* FFC 18pin 1mm pitch 30cm flex cable (contacts on same side)
+* FFC 18pin 1mm pitch connector (contacts at bottom)
 * 2 x 2x12pin 15.24mm Wide DIP Socket
   - or 1 x 2x24pin 15.24mm Wide DIP Socket
   - or 2 x 24pin 2.54mm pitch pin header socket
